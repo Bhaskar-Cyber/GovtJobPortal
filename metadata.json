@@ -1,0 +1,6 @@
+{
+  "name": "An Intelligent Job Recommendation System Using Machine Learning Techniques",
+  "description": "A fully responsive government career and job alerts portal mimicking a real-world platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
