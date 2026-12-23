@@ -7,6 +7,23 @@ import mysql.connector
 app = Flask(__name__)
 # Enable Cross-Origin Resource Sharing so our React frontend can connect local port 3000 -> 5000
 CORS(app)
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({
+        "status": "success",
+        "message": "GovtJobPortal Backend is running!",
+        "server": "Flask",
+        "deployment": "Live"
+    })
+
+
+#Add Helath check here
+@app.route("/api/health", methods=["GET"])
+def health():
+    return jsonify({
+        "status": "healthy",
+        "message": "Backend is working"
+    })
 
 # MySQL Connection Configuration (Configurable via Environment Variables)
 MYSQL_HOST = os.getenv("MYSQL_HOST", "localhost")
